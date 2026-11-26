@@ -1,0 +1,8 @@
+step,rows_after,rows_removed,note
+Load raw file,6207,0,"6,207 listings, 10 columns"
+Trim location text,6207,0,unique localities 302 -> 302
+Remove exact duplicates,5475,732,all 10 columns identical
+Replace 9 with null in amenity columns,5475,0,no rows removed; 9 = not specified
+Group small localities,5475,0,504 rows moved to 'Other'
+Flag price-per-sqft outliers,5475,0,"43 rows flagged outside Rs 639 - Rs 45,610 per sqft (kept, not removed)"
+Final clean table,5475,0,listing_id added

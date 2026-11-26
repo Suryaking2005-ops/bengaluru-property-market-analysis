@@ -1,0 +1,6 @@
+,Swimming pool,Gymnasium,Jogging track,Landscaped gardens,Maintenance staff
+Swimming pool,1.0,0.51,0.44,0.43,0.11
+Gymnasium,0.51,1.0,0.4,0.31,0.11
+Jogging track,0.44,0.4,1.0,0.59,0.21
+Landscaped gardens,0.43,0.31,0.59,1.0,0.22
+Maintenance staff,0.11,0.11,0.21,0.22,1.0

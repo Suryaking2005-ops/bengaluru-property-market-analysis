@@ -1,0 +1,11 @@
+sample,amenity,raw_gap_pct,size_adjusted_pct,size_and_locality_pct,joint_model_pct,joint_ci_low,joint_ci_high,joint_p_value
+Outliers removed,Swimming pool,52.21,12.99,9.02,3.69,-8.34,17.3,0.56
+Outliers removed,Gymnasium,37.83,6.66,7.17,0.39,-12.29,14.91,0.95
+Outliers removed,Jogging track,38.0,2.53,8.6,3.81,-4.54,12.9,0.38
+Outliers removed,Landscaped gardens,12.6,-2.1,7.9,3.02,-6.95,14.07,0.57
+Outliers removed,Maintenance staff,-3.83,2.25,7.92,3.71,-7.52,16.3,0.53
+All listings,Swimming pool,52.45,13.09,9.23,3.44,-8.56,17.02,0.59
+All listings,Gymnasium,38.04,6.74,7.43,0.39,-12.31,14.92,0.96
+All listings,Jogging track,38.26,2.73,8.95,3.89,-4.43,12.93,0.37
+All listings,Landscaped gardens,12.83,-1.91,8.17,2.97,-7.05,14.07,0.58
+All listings,Maintenance staff,-2.65,3.49,9.53,5.34,-6.56,18.75,0.39
